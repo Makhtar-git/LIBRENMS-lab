@@ -33,7 +33,9 @@ Brought the full stack up with `docker compose up -d`, deploying 7 containers: `
 
 Added a live device (the WSL2 host) to LibreNMS over SNMP and confirmed it was discovered correctly, with OS, hardware, uptime, and IP all populated automatically.
 
-![Devices list view](screenshots/WSL2-Ubuntu_host_device_172_28_165_228.png)
+#![Devices list view](screenshots/WSL2-Ubuntu_host_device_172.28.165.228.png)
+
+![Devices list view](screenshots/WSL2-Ubuntu_host_device_172.28.165.228.png)
 
 ![Device overview](screenshots/WSL2_host_device_overview.png)
 
